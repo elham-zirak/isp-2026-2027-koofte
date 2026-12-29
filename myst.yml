@@ -21,7 +21,7 @@ project:
        roles:
          - conceptualization
          - writing - original draft
-       - name:
+     - name:
          given: Elham
          family: Ziraksharkesh
        orcid: 0009-0006-3676-6341
@@ -32,7 +32,7 @@ project:
        roles:
          - conceptualization
          - writing - original draft
-   keywords:
+  keywords:
      - prodromal
      - Parkinson's disease
      - biomarker
