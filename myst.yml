@@ -9,21 +9,33 @@ project:
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-koofte
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
+  authors:
+     - name:
+         given: Zahra
+         family: Nazmi Adib
+       orcid: 0009-0006-5409-6919
+       affiliations:
+         - University of Pavia
+       email: Zahra.nazmiadib01@universitadipavia.it
+       corresponding: true
+       roles:
+         - conceptualization
+         - writing - original draft
+       - name:
+         given: Elham
+         family: Ziraksharkesh
+       orcid: 0009-0006-3676-6341
+       affiliations:
+         - Université Claude Bernard Lyon 1
+       email: elham.ziraksharkesh@etu.univ-lyon1.fr
+       corresponding: true
+       roles:
+         - conceptualization
+         - writing - original draft
+   keywords:
+     - prodromal
+     - Parkinson's disease
+     - biomarker
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
     - bib.bib
